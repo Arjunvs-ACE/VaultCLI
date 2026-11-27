@@ -33,8 +33,6 @@ A secure, multi-user, terminal-based password manager written in Python. Each us
 
 ## Screenshot
 
-_Add a screenshot or terminal recording here showing the app in action._
-
 ```
 === Multi-User Password Manager ===
 
